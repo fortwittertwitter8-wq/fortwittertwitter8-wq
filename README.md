@@ -9,4 +9,5 @@
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 --> test
-<img width="571" height="685" alt="Screenshot 2026-06-07 181731" src="https://github.com/user-attachments/assets/8bf90c6d-20d0-43a8-ac47-81b25ce6896f" />
+<img width="369" height="335" alt="image" src="https://github.com/user-attachments/assets/c840ce8a-127e-4c85-96ae-a23ccd7718a3" />
+
